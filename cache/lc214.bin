@@ -1014,7 +1014,7 @@ line-height:normal; text-indent:38px"><b>
 			de 2026)</a></span></p>
 			<p class="Artart" style="text-indent: 38px; margin-right: 0cm; margin-top: 15px; margin-bottom: 15px" align="justify">
 			<span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">
-			§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo 
+			<a name="art10§7"></a>§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo 
 			máximo de 5 (cinco) dias entre o pagamento antecipado e a data do 
 			fornecimento, as antecipações de que trata a alínea “a” do inciso I 
 			do §&nbsp;4º deste artigo poderão constar como débitos no período de 
@@ -11399,7 +11399,7 @@ text-transform:uppercase;layout-grid-mode:line"><font size="2">)</font></span></
 		227, de 2026)</a></span></p>
 			<p class="Artart" style="text-indent: 38px; margin-right: 0cm; margin-top: 15px; margin-bottom: 15px" align="justify">
 			<span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">
-			I - a base de cálculo do IBS e da CBS corresponderá, a cada período 
+			<a name="art219a-1"></a>I - a base de cálculo do IBS e da CBS corresponderá, a cada período 
 			de apuração, ao valor dos pontos emitidos, deduzidos os valores 
 			pagos no resgate dos pontos e os ressarcidos por pontos não 
 			utilizados computados como receita;</span><span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">&nbsp;&nbsp;&nbsp; </span>
@@ -11408,7 +11408,7 @@ text-transform:uppercase;layout-grid-mode:line"><font size="2">)</font></span></
 		227, de 2026)</a></span></p>
 			<p class="Artart" style="text-indent: 38px; margin-right: 0cm; margin-top: 15px; margin-bottom: 15px" align="justify">
 			<span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">
-			II - o adquirente dos pontos não terá direito ao crédito de IBS e de 
+			<a name="art219a-2"></a>II - o adquirente dos pontos não terá direito ao crédito de IBS e de 
 			CBS.</span><span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">&nbsp;&nbsp;&nbsp; </span>
 			<span style="font-size:10.0pt;font-family:&quot;Arial&quot;,sans-serif">
 			<a href="Lcp227.htm#art174">(Incluído pela Lei Complementar nº 
@@ -55295,7 +55295,7 @@ margin-left:0cm;margin-bottom:.0001pt;line-height:normal" align="center">
 </font>
 </body>
 </html>
-<script id="f5_cspm">(function(){var f5_cspm={f5_p:'JEALNGKBFDAOLPKMKBPJFOENDINCPMICKDIJFMDKGJAKGPMMAPIDNILAEDEHJJECKFCBIOFAAADIJAJJIJIAHDEFAAADKPLGPCHJFOHHGIIFPLBDIIKGHLEOOCGJFDCG',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='f5avr1120075894aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
+<script id="f5_cspm">(function(){var f5_cspm={f5_p:'KGBHLGHENKIJIDFPNELJNNIAGOLNOBDPIJLMAMNDMMLNFJGAHGEPJJNEAMPBAANDOAMBMFDAAALPCLNHFINALDGLAAMLFBCHKBNLEOEBODNBMJDBNOOOPONDPMLJLIFC',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='f5avr1120075894aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
 return;}}
 catch(err){return;}
 setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='f5_cspm'&&pair[1]=='1234')
